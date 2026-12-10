@@ -1,4 +1,4 @@
-
+<img width="1228" height="647" alt="image" src="https://github.com/user-attachments/assets/35a78ee0-0697-48c7-bcc1-32bbf5b86b58" />
 <!-- ========== VAISHNAVI | GITHUB PROFILE ========== -->
 
 <div align="center">
@@ -70,19 +70,17 @@ Hey! I'm **Vaishnavi**, a student and aspiring developer who loves exploring tec
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishu-1911&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=00D9FF&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api?username=vaishu-1911&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=vaishu-1911&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=00D9FF&currStreakLabel=BB86FC"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishu-1911&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishu-1911&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
 
 </div>
+
 
 ---
 
