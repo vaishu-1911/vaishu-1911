@@ -1,4 +1,3 @@
-<img width="1228" height="647" alt="image" src="https://github.com/user-attachments/assets/35a78ee0-0697-48c7-bcc1-32bbf5b86b58" />
 <!-- ========== VAISHNAVI | GITHUB PROFILE ========== -->
 
 <div align="center">
